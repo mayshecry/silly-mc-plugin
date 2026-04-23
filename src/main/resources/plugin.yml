@@ -1,0 +1,10 @@
+name: SillyMod
+version: '${version}'
+main: sillymod.SillyMod
+api-version: '1.21'
+description: A silly Paper plugin for Minecraft 1.21.1
+author: cysaw
+commands:
+  enable:
+    description: Starts the chaos dice roll.
+    permission: sillymod.enable
